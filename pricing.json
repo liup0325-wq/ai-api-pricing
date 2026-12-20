@@ -1,0 +1,316 @@
+{
+  "name": "AI API pricing snapshot",
+  "source": "Zhidaily — https://zhidaily.com",
+  "homepage": "https://zhidaily.com/en/guides/ai-api-pricing/",
+  "homepage_zh": "https://zhidaily.com/guides/ai-api-pricing/",
+  "checked": "2026-11-24",
+  "currency": "USD",
+  "unit": "per 1M tokens",
+  "license": "CC-BY-4.0",
+  "groups": [
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "note": "Four tiers per generation — Astra, Sol, Terra, Luna — a 100× price spread for far less than 100× capability. Past a 272K prompt (except Luna), the whole request bills at 2× input / 1.5× output."
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "note": "Output is exactly 5× input across the line, so talkative workloads are where Claude costs most."
+    },
+    {
+      "id": "google",
+      "label": "Google",
+      "note": "The largest context windows (1M–2M), but Pro tiers double their input price past a 200K prompt."
+    },
+    {
+      "id": "xai",
+      "label": "xAI",
+      "note": "One flat rate across the whole 256K window — on long prompts that matters more than the unit price."
+    },
+    {
+      "id": "qwen",
+      "label": "Qwen (Alibaba)",
+      "note": "International (Singapore) region rates. One price around the clock — no peak/off-peak split."
+    },
+    {
+      "id": "zai",
+      "label": "Z.ai (Zhipu)",
+      "note": "GLM weights are open and self-hostable, but the list price moved four times in three months — double-check the date on this group."
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "note": "Listed at off-peak rates. Peak hours cost double: 01:00–04:00 and 06:00–10:00 UTC on weekdays."
+    },
+    {
+      "id": "open",
+      "label": "Open weights (third-party hosts)",
+      "note": "No single official price — it moves with the host and the load. The savings are real; so are the rate limits."
+    }
+  ],
+  "rows": [
+    {
+      "group": "openai",
+      "model": "GPT-6 Astra",
+      "input": 10,
+      "output": 50,
+      "cached": 1,
+      "ctx": "1M"
+    },
+    {
+      "group": "openai",
+      "model": "GPT-6.1 Sol",
+      "input": 2,
+      "output": 10,
+      "cached": 0.1,
+      "ctx": "1M"
+    },
+    {
+      "group": "openai",
+      "model": "GPT-6.1 Terra",
+      "input": 1,
+      "output": 5,
+      "cached": 0.05,
+      "ctx": "1M"
+    },
+    {
+      "group": "openai",
+      "model": "GPT-6 Luna",
+      "input": 0.1,
+      "output": 0.5,
+      "cached": 0.01,
+      "ctx": "1M"
+    },
+    {
+      "group": "openai",
+      "model": "GPT-5 mini",
+      "input": 0.25,
+      "output": 2,
+      "cached": 0.025,
+      "ctx": "400K"
+    },
+    {
+      "group": "openai",
+      "model": "GPT-5 nano",
+      "input": 0.05,
+      "output": 0.4,
+      "cached": 0.005,
+      "ctx": "400K"
+    },
+    {
+      "group": "anthropic",
+      "model": "Claude Fable 5.2",
+      "input": 8,
+      "output": 40,
+      "cached": 0.2,
+      "ctx": "1M"
+    },
+    {
+      "group": "anthropic",
+      "model": "Claude Opus 5.5",
+      "input": 4,
+      "output": 20,
+      "cached": 0.2,
+      "ctx": "1M"
+    },
+    {
+      "group": "anthropic",
+      "model": "Claude Sonnet 5.5",
+      "input": 2,
+      "output": 10,
+      "cached": 0.1,
+      "ctx": "1M"
+    },
+    {
+      "group": "anthropic",
+      "model": "Claude Haiku 5.5",
+      "input": 0.1,
+      "output": 0.5,
+      "cached": 0.01,
+      "ctx": "1M"
+    },
+    {
+      "group": "anthropic",
+      "model": "Claude Haiku 4.5",
+      "input": 1,
+      "output": 5,
+      "cached": 0.1,
+      "ctx": "200K"
+    },
+    {
+      "group": "google",
+      "model": "Gemini 4 Argon",
+      "input": 2,
+      "output": 10,
+      "cached": 0.1,
+      "ctx": "1M"
+    },
+    {
+      "group": "google",
+      "model": "Gemini 4 Pro",
+      "input": 5,
+      "output": 25,
+      "cached": 0.5,
+      "ctx": "2M"
+    },
+    {
+      "group": "google",
+      "model": "Gemini 3.1 Pro",
+      "input": 2,
+      "output": 12,
+      "cached": 0.2,
+      "ctx": "1M"
+    },
+    {
+      "group": "google",
+      "model": "Gemini 4 Flash",
+      "input": 0.5,
+      "output": 2,
+      "cached": 0.05,
+      "ctx": "1M"
+    },
+    {
+      "group": "google",
+      "model": "Gemini 3 Flash",
+      "input": 0.5,
+      "output": 3,
+      "cached": 0.05,
+      "ctx": "1M"
+    },
+    {
+      "group": "google",
+      "model": "Gemini 2.5 Flash-Lite",
+      "input": 0.1,
+      "output": 0.4,
+      "cached": 0.01,
+      "ctx": "1M"
+    },
+    {
+      "group": "xai",
+      "model": "Grok 4",
+      "input": 3,
+      "output": 15,
+      "cached": null,
+      "ctx": "256K"
+    },
+    {
+      "group": "qwen",
+      "model": "Qwen3.8 Max",
+      "input": 2,
+      "output": 6,
+      "cached": 0.25,
+      "ctx": "1M"
+    },
+    {
+      "group": "qwen",
+      "model": "Qwen3.8 Flash",
+      "input": 0.15,
+      "output": 0.47,
+      "cached": 0.016,
+      "ctx": "1M"
+    },
+    {
+      "group": "zai",
+      "model": "GLM-5",
+      "input": 1,
+      "output": 3.2,
+      "cached": 0.2,
+      "ctx": "200K"
+    },
+    {
+      "group": "deepseek",
+      "model": "DeepSeek-V4-Pro",
+      "input": 0.66,
+      "output": 1.98,
+      "cached": 0.022,
+      "ctx": "1M"
+    },
+    {
+      "group": "deepseek",
+      "model": "DeepSeek-V4.1-Flash",
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.003,
+      "ctx": "1M",
+      "cny": {
+        "input": 1,
+        "output": 4,
+        "cached": 0.02
+      }
+    },
+    {
+      "group": "open",
+      "model": "gpt-oss-120b",
+      "input": 0.011,
+      "output": 0.041,
+      "cached": null,
+      "ctx": "—"
+    },
+    {
+      "group": "open",
+      "model": "Mistral Nemo",
+      "input": 0.029,
+      "output": 0.03,
+      "cached": null,
+      "ctx": "—"
+    }
+  ],
+  "notes": {
+    "Claude Haiku 5.5": {
+      "zh": "prompt ≤100K 按此价；超过后 $0.5 / $2.5",
+      "en": "Prompts up to 100K; above that $0.5 / $2.5"
+    },
+    "Gemini 4 Argon": {
+      "zh": "2026-12-01 起涨到 $4 / $20（缓存 $0.2）",
+      "en": "Rises to $4 / $20 (cache $0.2) on Dec 1, 2026"
+    },
+    "Gemini 3.1 Pro": {
+      "zh": "prompt >200K 后输入 $4 / 输出 $18",
+      "en": "Past a 200K prompt: $4 in / $18 out"
+    },
+    "GLM-5": {
+      "zh": "开源权重，可自托管",
+      "en": "Open weights, self-hostable"
+    },
+    "DeepSeek-V4-Pro": {
+      "zh": "闲时价",
+      "en": "Off-peak"
+    },
+    "DeepSeek-V4.1-Flash": {
+      "zh": "闲时价；人民币 ¥1 / ¥4",
+      "en": "Off-peak; ¥1 / ¥4 in CNY"
+    },
+    "gpt-oss-120b": {
+      "zh": "开源权重，价格随托管商",
+      "en": "Open weights, price varies by host"
+    },
+    "Mistral Nemo": {
+      "zh": "输出价几乎等于输入价，写多的任务反超",
+      "en": "Output costs about the same as input, so it wins on write-heavy jobs"
+    }
+  },
+  "changes": [
+    {
+      "at": "2026-11-24",
+      "model": "Claude Fable 5.2",
+      "field": "input",
+      "from": 10,
+      "to": 8
+    },
+    {
+      "at": "2026-11-24",
+      "model": "Claude Fable 5.2",
+      "field": "output",
+      "from": 50,
+      "to": 40
+    },
+    {
+      "at": "2026-11-24",
+      "model": "Claude Fable 5.2",
+      "field": "cached",
+      "from": 0.25,
+      "to": 0.2
+    }
+  ]
+}
