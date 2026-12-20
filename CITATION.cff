@@ -4,8 +4,8 @@ title: "AI API pricing snapshot"
 type: dataset
 authors:
   - name: "Zhidaily"
-version: "2026-11-24"
-date-released: 2026-11-24
+version: "2026-12-20"
+date-released: 2026-12-20
 url: "https://zhidaily.com/en/guides/ai-api-pricing/"
 repository-code: "https://github.com/liup0325-wq/ai-api-pricing"
 license: CC-BY-4.0

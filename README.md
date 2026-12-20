@@ -5,7 +5,7 @@ List prices for **25 AI API models across 8 vendor groups**, in **USD per 1M tok
 **Live table, cost calculator and what the numbers actually mean → [zhidaily.com/en/guides/ai-api-pricing](https://zhidaily.com/en/guides/ai-api-pricing/)**  
 中文：[zhidaily.com/guides/ai-api-pricing](https://zhidaily.com/guides/ai-api-pricing/)
 
-> Last check: **2026-11-24** · 25 models · 3 price changes logged
+> Last check: **2026-12-20** · 25 models · 6 price changes logged
 
 ## Prices
 
@@ -24,7 +24,7 @@ USD per 1M tokens. `cached` is the cache-**read** price; `—` means the vendor 
 | Anthropic | Claude Sonnet 5.5 | 2 | 10 | 0.1 | 1M |  |
 | Anthropic | Claude Haiku 5.5 | 0.1 | 0.5 | 0.01 | 1M | Prompts up to 100K; above that $0.5 / $2.5 |
 | Anthropic | Claude Haiku 4.5 | 1 | 5 | 0.1 | 200K |  |
-| Google | Gemini 4 Argon | 2 | 10 | 0.1 | 1M | Rises to $4 / $20 (cache $0.2) on Dec 1, 2026 |
+| Google | Gemini 4 Argon | 4 | 20 | 0.2 | 1M | Launch price $2 / $10 through Nov 30, 2026; $4 / $20 since Dec 1 (cache $0.2) |
 | Google | Gemini 4 Pro | 5 | 25 | 0.5 | 2M |  |
 | Google | Gemini 3.1 Pro | 2 | 12 | 0.2 | 1M | Past a 200K prompt: $4 in / $18 out |
 | Google | Gemini 4 Flash | 0.5 | 2 | 0.05 | 1M |  |
@@ -70,6 +70,9 @@ USD per 1M tokens. `cached` is the cache-**read** price; `—` means the vendor 
 
 | Date | Model | Field | From | To |
 | --- | --- | --- | ---: | ---: |
+| 2026-12-20 | Gemini 4 Argon | input | 2 | 4 |
+| 2026-12-20 | Gemini 4 Argon | output | 10 | 20 |
+| 2026-12-20 | Gemini 4 Argon | cached | 0.1 | 0.2 |
 | 2026-11-24 | Claude Fable 5.2 | input | 10 | 8 |
 | 2026-11-24 | Claude Fable 5.2 | output | 50 | 40 |
 | 2026-11-24 | Claude Fable 5.2 | cached | 0.25 | 0.2 |
